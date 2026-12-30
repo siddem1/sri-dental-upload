@@ -1,0 +1,233 @@
+/* =====================================
+   SRI DENTAL ADMIN THEME
+===================================== */
+:root {
+    --admin-bg: #faf3eb;
+    --admin-surface: #fffdf9;
+    --admin-white: #ffffff;
+
+    --admin-primary: #9f472c;
+    --admin-primary-hover: #72321f;
+    --admin-secondary:#a54f31;
+
+    --admin-sidebar: #371e17;
+    --admin-sidebar-hover:#543126;
+
+    --admin-heading: #332119;
+    --admin-text: #67584e;
+    --admin-border: #decdc0;
+    --admin-light:#ede4dc;
+
+    --admin-radius:20px;
+
+    --admin-shadow:
+    0 8px 25px rgba(55,30,23,0.06);
+
+    --admin-transition: 0.3s ease;
+}
+
+/*Global Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--admin-bg);
+    color: var(--admin-text);
+    font-family: "Inter",Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: Georgia,serif;
+    color: var(--admin-heading);
+    font-weight: 500;
+    letter-spacing: -0.5px;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+:focus-visible {
+    outline: 3px solid var(--admin-primary);
+    outline-offset: 4px;
+}
+
+#root {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+/* =====================================
+   ADMIN LOGIN PAGE
+===================================== */
+
+.admin-login {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.login-brand {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(35px, 5vw, 85px);
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    #371e17,
+    #5f3225,
+    #8b422c
+  );
+
+  color: #fff8f0;
+}
+
+.login-brand h1 {
+  color: #fff8f0;
+  font-size: clamp(42px, 4.5vw, 74px);
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+
+.login-brand h1 em {
+  color: #efb99e;
+  font-weight: 400;
+}
+
+.login-brand p {
+  color: #f1ded1;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 480px;
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: #fff8f0;
+}
+
+.login-brand::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  bottom: -180px;
+  right: -150px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow:
+    0 0 0 40px rgba(255, 255, 255, 0.03),
+    0 0 0 80px rgba(255, 255, 255, 0.03);
+  pointer-events: none;
+}
+
+.login-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--admin-bg);
+  padding: 35px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 480px;
+  padding: clamp(28px, 4vw, 50px);
+
+  background: var(--admin-white);
+  border: 1px solid var(--admin-border);
+  border-radius: 28px;
+  box-shadow: var(--admin-shadow);
+
+  animation: adminFadeIn 0.5s ease;
+}
+
+.login-card h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.login-card p {
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.login-label {
+  color: var(--admin-primary);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 30px;
+  color: var(--admin-text);
+  font-size: 14px;
+}
+
+/*===============
+SIDEBAR
+===============*/
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    width: 270px;
+    height: 100dvh;
+    position: sticky;
+    top: 0;
+
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+
+    padding: 28px 18px;
+    background: var(--admin-sidebar);
+
+    color: #fff8f0;
+    overflow-y: auto;
+
+}
+
+.sidebar-logo {
+    padding: 15px;
+    margin-bottom: 35px;
+}
+
+.sidebar-logo h2 {
+    color: #fff8f0;
+    margin: 0;
+    font-size: 29px;
+}
+

@@ -1,0 +1,422 @@
+.sd-auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(320px, 0.88fr) minmax(460px, 1.12fr);
+  background: #f4f7fa;
+  color: #0f172a;
+  font-family: inherit;
+}
+
+.sd-auth-brand {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(30px, 5vw, 72px);
+  color: #f0fdfa;
+  background:
+    radial-gradient(ellipse at 85% 70%, #1c7771 0, transparent 38%),
+    linear-gradient(145deg, #0b3434 0%, #103e3d 55%, #0c5450 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.sd-auth-brand::after {
+  content: "";
+  width: 360px;
+  height: 360px;
+  position: absolute;
+  right: -145px;
+  bottom: -180px;
+  border: 1px solid #99f6e433;
+  border-radius: 50%;
+  box-shadow: 0 0 0 34px #99f6e40a, 0 0 0 70px #99f6e408;
+  pointer-events: none;
+}
+
+.sd-auth-logo {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.sd-auth-logo-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  color: #0f766e;
+  background: #ccfbf1;
+  border-radius: 15px;
+}
+
+.sd-auth-logo strong,
+.sd-auth-logo small {
+  display: block;
+}
+
+.sd-auth-logo strong {
+  font-size: 20px;
+  letter-spacing: -0.03em;
+}
+
+.sd-auth-logo small {
+  margin-top: 3px;
+  color: #a7d6d1;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+}
+
+.sd-auth-brand-copy {
+  width: min(100%, 560px);
+  margin: auto 0;
+  padding: 48px 0;
+}
+
+.sd-auth-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid #99f6e433;
+  border-radius: 999px;
+  color: #b7ece5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.sd-auth-brand-copy h1 {
+  max-width: 550px;
+  margin: 28px 0 18px;
+  color: #f0fdfa;
+  font-size: clamp(36px, 4vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.sd-auth-brand-copy > p {
+  max-width: 450px;
+  color: #c0dcda;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.sd-auth-promise {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+  color: #a7f3e7;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sd-auth-brand-footer,
+.sd-auth-panel-footer {
+  color: #a7d6d1;
+  font-size: 12px;
+}
+
+.sd-auth-panel {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 34px 22px;
+  background:
+    radial-gradient(ellipse at 50% 35%, #ffffff 0, #f8fafc 62%, #f1f5f9 100%);
+}
+
+.sd-auth-card {
+  width: min(100%, 440px);
+  padding: 42px;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 24px 70px #103e3d12, 0 2px 8px #0f172a08;
+}
+
+.sd-auth-mobile-brand {
+  display: none;
+}
+
+.sd-auth-eyebrow {
+  color: #0f766e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.sd-auth-card h2 {
+  margin: 11px 0 9px;
+  color: #102a2a;
+  font-size: 29px;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.sd-auth-description {
+  margin-bottom: 26px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.sd-auth-form {
+  display: grid;
+  gap: 19px;
+}
+
+.sd-auth-form-compact {
+  gap: 12px;
+}
+
+.sd-auth-field {
+  display: grid;
+  gap: 8px;
+}
+
+.sd-auth-field label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.sd-auth-field > input,
+.sd-auth-password input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 11px;
+  outline: none;
+  background: #fff;
+  color: #0f172a;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.sd-auth-field > input:focus,
+.sd-auth-password input:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px #0f766e1c;
+}
+
+.sd-auth-field small {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.sd-auth-password {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.sd-auth-password input {
+  padding-right: 48px;
+}
+
+.sd-auth-eye {
+  width: 42px;
+  height: 44px;
+  position: absolute;
+  top: 2px;
+  right: 3px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.sd-auth-eye:hover {
+  color: #0f766e;
+}
+
+.sd-auth-submit {
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 3px;
+  border: 0;
+  border-radius: 11px;
+  background: #0f766e;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.sd-auth-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #115e59;
+}
+
+.sd-auth-submit:disabled {
+  cursor: wait;
+  opacity: 0.78;
+}
+
+.sd-auth-spinner {
+  width: 17px;
+  height: 17px;
+  display: inline-block;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: sd-auth-spin 0.7s linear infinite;
+}
+
+@keyframes sd-auth-spin {
+  to { transform: rotate(360deg); }
+}
+
+.sd-auth-error,
+.sd-auth-success {
+  padding: 11px 13px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.sd-auth-error {
+  margin: 0;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.sd-auth-success {
+  margin-bottom: 17px;
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.sd-auth-success-block {
+  padding: 17px;
+  line-height: 1.7;
+}
+
+.sd-auth-switch {
+  margin: 22px 0 0;
+  color: #64748b;
+  text-align: center;
+  font-size: 13px;
+}
+
+.sd-auth-switch a {
+  color: #0f766e;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.sd-auth-switch a:hover {
+  text-decoration: underline;
+}
+
+.sd-auth-legal {
+  margin: 28px 0 0;
+  padding-top: 19px;
+  border-top: 1px solid #eef2f6;
+  color: #94a3b8;
+  text-align: center;
+  font-size: 11px;
+}
+
+.sd-auth-panel-footer {
+  margin-top: 25px;
+  color: #94a3b8;
+}
+
+.sd-auth-loading {
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  background: #f4f7fa;
+  color: #475569;
+  font-size: 14px;
+}
+
+.sd-auth-loading .sd-auth-spinner {
+  width: 27px;
+  height: 27px;
+  color: #0f766e;
+}
+
+@media (max-width: 900px) {
+  .sd-auth-page {
+    grid-template-columns: minmax(290px, 0.82fr) minmax(400px, 1.18fr);
+  }
+
+  .sd-auth-brand {
+    padding: 38px;
+  }
+
+  .sd-auth-card {
+    padding: 34px;
+  }
+}
+
+@media (max-width: 700px) {
+  .sd-auth-page {
+    display: block;
+    min-height: 100vh;
+    padding: 0;
+    background: #f4f7fa;
+  }
+
+  .sd-auth-brand {
+    display: none;
+  }
+
+  .sd-auth-panel {
+    min-height: 100vh;
+    padding: 26px 18px 18px;
+    background: linear-gradient(180deg, #eaf7f4 0, #f4f7fa 250px);
+  }
+
+  .sd-auth-card {
+    width: min(100%, 470px);
+    padding: 30px 24px;
+    border-radius: 20px;
+  }
+
+  .sd-auth-mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    color: #103e3d;
+    font-size: 18px;
+  }
+
+  .sd-auth-mobile-brand .sd-auth-logo-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+  }
+}
+
+@media (max-width: 380px) {
+  .sd-auth-card {
+    padding: 26px 19px;
+  }
+
+  .sd-auth-card h2 {
+    font-size: 25px;
+  }
+}

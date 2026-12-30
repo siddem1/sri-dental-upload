@@ -1,0 +1,51 @@
+.sd-whatsapp-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.sd-whatsapp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  border: 1px solid #9f472c;
+  border-radius: 12px;
+  background: #9f472c;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.sd-whatsapp-button:hover:not(:disabled) {
+  background: #78351f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(159, 71, 44, 0.2);
+}
+
+.sd-whatsapp-button:focus-visible {
+  outline: 3px solid #9f472c;
+  outline-offset: 3px;
+}
+
+.sd-whatsapp-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.sd-whatsapp-note {
+  color: #82412d;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .sd-whatsapp-wrapper,
+  .sd-whatsapp-button {
+    width: 100%;
+  }
+}
